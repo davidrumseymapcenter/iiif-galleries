@@ -540,9 +540,9 @@
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@id": "https://purl.stanford.edu/mh478rs8483/iiif/manifest",
+      "@id": "https://purl.stanford.edu/zx964yr3529/iiif/manifest",
       "@type": "sc:Manifest",
-      "label": "Map book of Stanford lands",
+      "label": "Villa land along the San Jose Railroad between Redwood City and Mountain View / Published by A. Rosenfield; Lith Britten & C",
       "attribution": "Provided by the Stanford University Libraries",
       "logo": {
         "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
@@ -553,17 +553,17 @@
         }
       },
       "seeAlso": {
-        "@id": "https://purl.stanford.edu/mh478rs8483.mods",
+        "@id": "https://purl.stanford.edu/zx964yr3529.mods",
         "format": "application/mods+xml"
       },
       "metadata": [
         {
           "label": "Available Online",
-          "value": "<a href='https://purl.stanford.edu/mh478rs8483'>https://purl.stanford.edu/mh478rs8483</a>"
+          "value": "<a href='https://purl.stanford.edu/zx964yr3529'>https://purl.stanford.edu/zx964yr3529</a>"
         },
         {
           "label": "Title",
-          "value": "Map book of Stanford lands"
+          "value": "Villa land along the San Jose Railroad between Redwood City and Mountain View / Published by A. Rosenfield; Lith Britten & C"
         },
         {
           "label": "Type",
@@ -571,15 +571,11 @@
         },
         {
           "label": "Format",
-          "value": "1 sheet, 9.25 x 11.5 in."
+          "value": "28 x 21 in."
         },
         {
           "label": "Language",
           "value": "English"
-        },
-        {
-          "label": "Abstract",
-          "value": "Stanford landholdings in California including PASF, various ranchos, campus grounds, Vina; and lists of patents and deeds to LS, JS and later LSJU.  Indexed."
         },
         {
           "label": "Description",
@@ -587,55 +583,7 @@
         },
         {
           "label": "Subject",
-          "value": "Stanford, Leland, 1824-1893"
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford, Jane Lathrop, 1828-1905"
-        },
-        {
-          "label": "Subject",
-          "value": "Vina Ranch (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Menlo Park (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Mayfield (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho de las Pulgas (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho Corte de Madera (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho Agua Caliente (Alameda County, Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Esquon Rancho (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Butte County (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Tehama County (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "San Francisco (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Palo Alto Stock Farm (Calif.)"
+          "value": "Palo Alto (Calif.)"
         },
         {
           "label": "Subject",
@@ -643,23 +591,23 @@
         },
         {
           "label": "Coverage",
-          "value": "122°10′27″W -- 122°09′53″W / 37°25′48″N -- 37°25′29″N"
+          "value": "122°13′58″W -- 122°00′52″W / 37°30′15″N -- 37°20′47″N"
         },
         {
           "label": "Coverage",
-          "value": "122°11′29″W -- 122°08′58″W / 37°26′37″N -- 37°24′23″N"
+          "value": "122°14′27″W -- 122°03′09″W / 37°29′48″N -- 37°23′01″N"
         },
         {
           "label": "Date",
-          "value": "1869 - 1903"
+          "value": "1868 - 1869"
         },
         {
           "label": "Identifier",
-          "value": "Source ID: sc1049_m803"
+          "value": "Source ID: sc1049_m011"
         },
         {
           "label": "Identifier",
-          "value": "https://purl.stanford.edu/mh478rs8483"
+          "value": "https://purl.stanford.edu/zx964yr3529"
         },
         {
           "label": "Relation",
@@ -672,52 +620,52 @@
       ],
       "description": "Digitized by Stanford University Libraries.",
       "thumbnail": {
-        "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0001/full/!400,400/0/default.jpg",
+        "@id": "https://stacks.stanford.edu/image/iiif/zx964yr3529%2Fzx964yr3529_00_0001/full/!400,400/0/default.jpg",
         "@type": "dctypes:Image",
         "format": "image/jpeg",
         "service": {
           "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0001",
+          "@id": "https://stacks.stanford.edu/image/iiif/zx964yr3529%2Fzx964yr3529_00_0001",
           "profile": "http://iiif.io/api/image/2/level2.json"
         },
-        "width": 343,
+        "width": 299,
         "height": 400
       },
       "sequences": [
         {
-          "@id": "https://purl.stanford.edu/mh478rs8483/iiif/manifest#sequence-1",
+          "@id": "https://purl.stanford.edu/zx964yr3529/iiif/manifest#sequence-1",
           "@type": "sc:Sequence",
           "label": "Current order",
           "viewingDirection": "left-to-right",
           "canvases": [
             {
-              "@id": "https://purl.stanford.edu/mh478rs8483/iiif/canvas/cocina-fileSet-mh478rs8483-mh478rs8483_3",
+              "@id": "https://purl.stanford.edu/zx964yr3529/iiif/canvas/cocina-fileSet-zx964yr3529-zx964yr3529_1",
               "@type": "sc:Canvas",
-              "label": "Image 3",
-              "height": 6004,
-              "width": 5147,
+              "label": "Image 1",
+              "height": 17335,
+              "width": 12950,
               "rendering": [
                 {
-                  "@id": "https://stacks.stanford.edu/file/mh478rs8483/mh478rs8483_00_0003.jp2",
-                  "label": "Original source file (5.56 MB)",
+                  "@id": "https://stacks.stanford.edu/file/zx964yr3529/zx964yr3529_00_0001.jp2",
+                  "label": "Original source file (40.3 MB)",
                   "format": "image/jp2"
                 }
               ],
               "images": [
                 {
-                  "@id": "https://purl.stanford.edu/mh478rs8483/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fmh478rs8483-mh478rs8483_3%2Fmh478rs8483_00_0003.jp2",
+                  "@id": "https://purl.stanford.edu/zx964yr3529/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fzx964yr3529-zx964yr3529_1%2Fzx964yr3529_00_0001.jp2",
                   "@type": "oa:Annotation",
                   "motivation": "sc:painting",
-                  "on": "https://purl.stanford.edu/mh478rs8483/iiif/canvas/cocina-fileSet-mh478rs8483-mh478rs8483_3",
+                  "on": "https://purl.stanford.edu/zx964yr3529/iiif/canvas/cocina-fileSet-zx964yr3529-zx964yr3529_1",
                   "resource": {
-                    "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0003/full/full/0/default.jpg",
+                    "@id": "https://stacks.stanford.edu/image/iiif/zx964yr3529%2Fzx964yr3529_00_0001/full/full/0/default.jpg",
                     "@type": "dctypes:Image",
                     "format": "image/jpeg",
-                    "height": 6004,
-                    "width": 5147,
+                    "height": 17335,
+                    "width": 12950,
                     "service": {
                       "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0003",
+                      "@id": "https://stacks.stanford.edu/image/iiif/zx964yr3529%2Fzx964yr3529_00_0001",
                       "profile": "http://iiif.io/api/image/2/level2.json"
                     }
                   }
@@ -908,196 +856,6 @@
                     "service": {
                       "@context": "http://iiif.io/api/image/2/context.json",
                       "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0040",
-                      "profile": "http://iiif.io/api/image/2/level2.json"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@id": "https://purl.stanford.edu/mh478rs8483/iiif/manifest",
-      "@type": "sc:Manifest",
-      "label": "Map book of Stanford lands",
-      "attribution": "Provided by the Stanford University Libraries",
-      "logo": {
-        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        }
-      },
-      "seeAlso": {
-        "@id": "https://purl.stanford.edu/mh478rs8483.mods",
-        "format": "application/mods+xml"
-      },
-      "metadata": [
-        {
-          "label": "Available Online",
-          "value": "<a href='https://purl.stanford.edu/mh478rs8483'>https://purl.stanford.edu/mh478rs8483</a>"
-        },
-        {
-          "label": "Title",
-          "value": "Map book of Stanford lands"
-        },
-        {
-          "label": "Type",
-          "value": "Maps"
-        },
-        {
-          "label": "Format",
-          "value": "1 sheet, 9.25 x 11.5 in."
-        },
-        {
-          "label": "Language",
-          "value": "English"
-        },
-        {
-          "label": "Abstract",
-          "value": "Stanford landholdings in California including PASF, various ranchos, campus grounds, Vina; and lists of patents and deeds to LS, JS and later LSJU.  Indexed."
-        },
-        {
-          "label": "Description",
-          "value": "Digitized by Stanford University Libraries."
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford, Leland, 1824-1893"
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford, Jane Lathrop, 1828-1905"
-        },
-        {
-          "label": "Subject",
-          "value": "Vina Ranch (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Menlo Park (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Mayfield (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho de las Pulgas (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho Corte de Madera (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Rancho Agua Caliente (Alameda County, Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Esquon Rancho (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Butte County (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Tehama County (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "San Francisco (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Palo Alto Stock Farm (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford (Calif.)"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°10′27″W -- 122°09′53″W / 37°25′48″N -- 37°25′29″N"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°11′29″W -- 122°08′58″W / 37°26′37″N -- 37°24′23″N"
-        },
-        {
-          "label": "Date",
-          "value": "1869 - 1903"
-        },
-        {
-          "label": "Identifier",
-          "value": "Source ID: sc1049_m803"
-        },
-        {
-          "label": "Identifier",
-          "value": "https://purl.stanford.edu/mh478rs8483"
-        },
-        {
-          "label": "Relation",
-          "value": "Stanford University map collection : 1853-1998"
-        },
-        {
-          "label": "Record published",
-          "value": "2026-08-01"
-        }
-      ],
-      "description": "Digitized by Stanford University Libraries.",
-      "thumbnail": {
-        "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0001/full/!400,400/0/default.jpg",
-        "@type": "dctypes:Image",
-        "format": "image/jpeg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0001",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        },
-        "width": 343,
-        "height": 400
-      },
-      "sequences": [
-        {
-          "@id": "https://purl.stanford.edu/mh478rs8483/iiif/manifest#sequence-1",
-          "@type": "sc:Sequence",
-          "label": "Current order",
-          "viewingDirection": "left-to-right",
-          "canvases": [
-            {
-              "@id": "https://purl.stanford.edu/mh478rs8483/iiif/canvas/cocina-fileSet-mh478rs8483-mh478rs8483_39",
-              "@type": "sc:Canvas",
-              "label": "Image 39",
-              "height": 6004,
-              "width": 5147,
-              "rendering": [
-                {
-                  "@id": "https://stacks.stanford.edu/file/mh478rs8483/mh478rs8483_00_0039.jp2",
-                  "label": "Original source file (5.55 MB)",
-                  "format": "image/jp2"
-                }
-              ],
-              "images": [
-                {
-                  "@id": "https://purl.stanford.edu/mh478rs8483/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fmh478rs8483-mh478rs8483_39%2Fmh478rs8483_00_0039.jp2",
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "on": "https://purl.stanford.edu/mh478rs8483/iiif/canvas/cocina-fileSet-mh478rs8483-mh478rs8483_39",
-                  "resource": {
-                    "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0039/full/full/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "format": "image/jpeg",
-                    "height": 6004,
-                    "width": 5147,
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0039",
                       "profile": "http://iiif.io/api/image/2/level2.json"
                     }
                   }
@@ -3701,163 +3459,6 @@
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
-      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350029~90117418/manifest",
-      "label": "Text: San Mateo",
-      "attribution": "David Rumsey Historical Map Collection",
-      "service": {
-        "@context": "http://iiif.io/api/search/1/context.json",
-        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~350029~90117418/search",
-        "profile": "http://iiif.io/api/search/1/search"
-      },
-      "sequences": [
-        {
-          "@type": "sc:Sequence",
-          "canvases": [
-            {
-              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350029~90117418/canvas/c1",
-              "@type": "sc:Canvas",
-              "label": "Text: San Mateo",
-              "description": "",
-              "metadata": [
-                {
-                  "label": "Author",
-                  "value": "San Mateo Chamber of Commerce"
-                },
-                {
-                  "label": "Date",
-                  "value": "1956"
-                },
-                {
-                  "label": "Short Title",
-                  "value": "Text: San Mateo"
-                },
-                {
-                  "label": "Publisher",
-                  "value": "San Mateo Chamber of Commerce"
-                },
-                {
-                  "label": "Publisher Location",
-                  "value": "San Mateo"
-                },
-                {
-                  "label": "Type",
-                  "value": "Text Page"
-                },
-                {
-                  "label": "Obj Height cm",
-                  "value": "34"
-                },
-                {
-                  "label": "Obj Width cm",
-                  "value": "28"
-                },
-                {
-                  "label": "County",
-                  "value": "San Mateo County (Calif.)"
-                },
-                {
-                  "label": "Full Title",
-                  "value": "(Text page to) San Mateo"
-                },
-                {
-                  "label": "List No",
-                  "value": "15467.002"
-                },
-                {
-                  "label": "Series No",
-                  "value": "2"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "San Mateo Chamber of Commerce"
-                },
-                {
-                  "label": "Pub Date",
-                  "value": "1956"
-                },
-                {
-                  "label": "Pub Title",
-                  "value": "San Mateo"
-                },
-                {
-                  "label": "Pub Note",
-                  "value": "\"The Sun Loves San Mateo…And So Will You!’ promises this fun brochure issued in 1956 by the city’s Chamber of Commerce. ‘The City with California’s Perfect Climate’ is located about 19 miles south of San Francisco and boasts superb convention facilities, a robust transportation network, and numerous recreational opportunities, according to the promotional text. The pictorial map magnifies San Mateo’s position on the peninsula, with illustrated vignettes representing points of interest like Stanford University, the Methuselah Redwood, and the Cow Palace in San Francisco (home of the 1956 Republican National Convention). Ten different San Mateo businesses are numbered and identified within the image, with corresponding photographs and descriptions found along the top and bottom folds.\" (Curtis Wright, 2023)"
-                },
-                {
-                  "label": "Pub List No",
-                  "value": "15467.000"
-                },
-                {
-                  "label": "Pub Type",
-                  "value": "Separate Map"
-                },
-                {
-                  "label": "Pub Height cm",
-                  "value": "34"
-                },
-                {
-                  "label": "Pub Width cm",
-                  "value": "28"
-                },
-                {
-                  "label": "Image No",
-                  "value": "15467002.jp2"
-                },
-                {
-                  "label": "Download 1",
-                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/205/15467002.jp2 target=_blank>Full Image Download in JP2 Format</a>"
-                },
-                {
-                  "label": "Download 2",
-                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
-                },
-                {
-                  "label": "Authors",
-                  "value": "San Mateo Chamber of Commerce"
-                }
-              ],
-              "thumbnail": {
-                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~350029~90117418/full/!96,96/0/default.jpg",
-                "format": "image/jpeg"
-              },
-              "images": [
-                {
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "resource": {
-                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~350029~90117418/full/!1024,1024/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~350029~90117418",
-                      "profile": "http://iiif.io/api/image/2/level1.json",
-                      "protocol": "http://iiif.io/api/image"
-                    },
-                    "format": "image/jpeg",
-                    "width": 6971,
-                    "height": 8268
-                  },
-                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350029~90117418/canvas/c1"
-                }
-              ],
-              "otherContent": [
-                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350029~90117418/list/luna"
-              ],
-              "width": 6971,
-              "height": 8268
-            }
-          ]
-        }
-      ],
-      "logo": {
-        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
-        "format": "image/png"
-      },
-      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~350029~90117418"
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350028~90117419/manifest",
       "label": "San Mateo",
       "attribution": "David Rumsey Historical Map Collection",
@@ -4353,6 +3954,164 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~260375~5522955"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://purl.stanford.edu/ch473gp4372/iiif/manifest",
+      "@type": "sc:Manifest",
+      "label": "Adjacent Land Zoning and Proposed Intent of Land Uses, Master Plan for Stanford Lands, 1961",
+      "attribution": "Provided by the Stanford University Libraries",
+      "logo": {
+        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        }
+      },
+      "seeAlso": {
+        "@id": "https://purl.stanford.edu/ch473gp4372.mods",
+        "format": "application/mods+xml"
+      },
+      "metadata": [
+        {
+          "label": "Available Online",
+          "value": "<a href='https://purl.stanford.edu/ch473gp4372'>https://purl.stanford.edu/ch473gp4372</a>"
+        },
+        {
+          "label": "Title",
+          "value": "Adjacent Land Zoning and Proposed Intent of Land Uses, Master Plan for Stanford Lands, 1961"
+        },
+        {
+          "label": "Contributor",
+          "value": "Stanford University. Planning Office"
+        },
+        {
+          "label": "Type",
+          "value": "Maps"
+        },
+        {
+          "label": "Format",
+          "value": "30\"x40\""
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Abstract",
+          "value": "Topographic map prepared by the Stanford University Planning Office depicting land use adjacent to the Stanford University campus"
+        },
+        {
+          "label": "Description",
+          "value": "Digitized by Stanford University Libraries."
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford University Lands > Maps"
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford University Campus > Maps"
+        },
+        {
+          "label": "Subject",
+          "value": "Palo Alto (Calif.)"
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford (Calif.)"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°11′28″W -- 122°08′58″W / 37°26′36″N -- 37°24′22″N"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°11′29″W -- 122°08′58″W / 37°26′37″N -- 37°24′23″N"
+        },
+        {
+          "label": "Date",
+          "value": "December 13, 1961"
+        },
+        {
+          "label": "Identifier",
+          "value": "Source ID: sc1049_m834"
+        },
+        {
+          "label": "Identifier",
+          "value": "Accession number: Master_Plan_Adjacent_land_zoning_Intent_land_Uses_1961_0001"
+        },
+        {
+          "label": "Identifier",
+          "value": "https://purl.stanford.edu/ch473gp4372"
+        },
+        {
+          "label": "Relation",
+          "value": "Stanford University map collection : 1853-1998"
+        },
+        {
+          "label": "Record published",
+          "value": "2026-08-01"
+        }
+      ],
+      "description": "Digitized by Stanford University Libraries.",
+      "thumbnail": {
+        "@id": "https://stacks.stanford.edu/image/iiif/ch473gp4372%2Fch473gp4372_00_0001/full/!400,400/0/default.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/ch473gp4372%2Fch473gp4372_00_0001",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        },
+        "width": 400,
+        "height": 301
+      },
+      "sequences": [
+        {
+          "@id": "https://purl.stanford.edu/ch473gp4372/iiif/manifest#sequence-1",
+          "@type": "sc:Sequence",
+          "label": "Current order",
+          "viewingDirection": "left-to-right",
+          "canvases": [
+            {
+              "@id": "https://purl.stanford.edu/ch473gp4372/iiif/canvas/cocina-fileSet-ch473gp4372-ch473gp4372_1",
+              "@type": "sc:Canvas",
+              "label": "Image 1",
+              "height": 18448,
+              "width": 24546,
+              "rendering": [
+                {
+                  "@id": "https://stacks.stanford.edu/file/ch473gp4372/ch473gp4372_00_0001.jp2",
+                  "label": "Original source file (81.3 MB)",
+                  "format": "image/jp2"
+                }
+              ],
+              "images": [
+                {
+                  "@id": "https://purl.stanford.edu/ch473gp4372/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fch473gp4372-ch473gp4372_1%2Fch473gp4372_00_0001.jp2",
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "on": "https://purl.stanford.edu/ch473gp4372/iiif/canvas/cocina-fileSet-ch473gp4372-ch473gp4372_1",
+                  "resource": {
+                    "@id": "https://stacks.stanford.edu/image/iiif/ch473gp4372%2Fch473gp4372_00_0001/full/full/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 18448,
+                    "width": 24546,
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://stacks.stanford.edu/image/iiif/ch473gp4372%2Fch473gp4372_00_0001",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
