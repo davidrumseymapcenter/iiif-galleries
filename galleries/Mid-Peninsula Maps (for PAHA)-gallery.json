@@ -1323,164 +1323,113 @@
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://www.loc.gov/item/sanborn00747_005/manifest.json",
       "@type": "sc:Manifest",
-      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340101~90108250/manifest",
-      "label": "Covers: Thomas Bros. Book block",
-      "attribution": "David Rumsey Historical Map Collection",
-      "service": {
-        "@context": "http://iiif.io/api/search/1/context.json",
-        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~340101~90108250/search",
-        "profile": "http://iiif.io/api/search/1/search"
-      },
+      "attribution": "Provided by the Library of Congress",
+      "description": "May 1908. 23 sheet(s).",
+      "label": "Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California.",
+      "logo": "https://loc.gov/static/images/logo-loc-new-branding.svg",
+      "metadata": [
+        {
+          "label": "APA Citation Style",
+          "value": "(1908) <cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/sanborn00747_005/."
+        },
+        {
+          "label": "MLA Citation Style",
+          "value": "<cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May, 1908. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/sanborn00747_005/&gt;."
+        },
+        {
+          "label": "Chicago Citation Style",
+          "value": "<cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May, 1908. Map. https://www.loc.gov/item/sanborn00747_005/."
+        },
+        {
+          "label": "Contributors",
+          "value": ""
+        },
+        {
+          "label": "Created Published",
+          "value": [
+            "Sanborn Map Company, May 1908"
+          ]
+        },
+        {
+          "label": "Original Format",
+          "value": [
+            "map"
+          ]
+        },
+        {
+          "label": "Subjects",
+          "value": []
+        },
+        {
+          "label": "Online Format",
+          "value": [
+            "image"
+          ]
+        },
+        {
+          "label": "Item Url",
+          "value": "https://www.loc.gov/item/sanborn00747_005/"
+        }
+      ],
+      "navDate": null,
+      "seeAlso": [],
       "sequences": [
         {
           "@type": "sc:Sequence",
           "canvases": [
             {
-              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340101~90108250/canvas/c1",
-              "@type": "sc:Canvas",
-              "label": "Covers: Thomas Bros. Book block",
-              "description": "",
-              "metadata": [
-                {
-                  "label": "Author",
-                  "value": "Thomas Brothers."
-                },
-                {
-                  "label": "Date",
-                  "value": "1925"
-                },
-                {
-                  "label": "Short Title",
-                  "value": "Covers: Thomas Bros. Book block"
-                },
-                {
-                  "label": "Publisher",
-                  "value": "Thomas Bros."
-                },
-                {
-                  "label": "Publisher Location",
-                  "value": "Oakland, Calif."
-                },
-                {
-                  "label": "Type",
-                  "value": "Covers"
-                },
-                {
-                  "label": "Obj Height cm",
-                  "value": "39"
-                },
-                {
-                  "label": "Obj Width cm",
-                  "value": "53"
-                },
-                {
-                  "label": "Note",
-                  "value": "Thomas Brothers atlas consists of 118 blue line print and a separate section of 34 vicinity maps. Paste down title and color key map on verso of cover. Includes block index. Bolt - fastened maps, in pebbled cloth boards, maroon cloth back strip and slot-headed pins, with cover title in gilt \"Thomas Bro. Block book\". Maps showing streets, address block numbers and lots with dimensions, land ownership, tracts, etc. Date estimated."
-                },
-                {
-                  "label": "Full Title",
-                  "value": "(Covers to) Thomas Bros. new block book of Palo Alto and vicinity. Compiled & published by Thomas Bros Map publishers, Oakland. (Cover title) Thomas Bros. Book block."
-                },
-                {
-                  "label": "List No",
-                  "value": "13231.001"
-                },
-                {
-                  "label": "Series No",
-                  "value": "1"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "Thomas Brothers."
-                },
-                {
-                  "label": "Pub Date",
-                  "value": "1925"
-                },
-                {
-                  "label": "Pub Title",
-                  "value": "Thomas Bros. new block book of Palo Alto and vicinity. Compiled & published by Thomas Bros Map publishers, Oakland. (Cover title) Thomas Bros. Book block."
-                },
-                {
-                  "label": "Pub Note",
-                  "value": "Thomas Brothers atlas consists of 118 blue line print and a separate section of 34 vicinity maps. Paste down title and color key map on verso of cover. Includes block index. Bolt - fastened maps, in pebbled cloth boards, maroon cloth back strip and slot-headed pins, with cover title in gilt \"Thomas Bro. Block book\". Maps showing streets, address block numbers and lots with dimensions, land ownership, tracts, etc. Date estimated."
-                },
-                {
-                  "label": "Pub List No",
-                  "value": "13231.000"
-                },
-                {
-                  "label": "Pub Type",
-                  "value": "City Atlas"
-                },
-                {
-                  "label": "Pub Maps",
-                  "value": "152"
-                },
-                {
-                  "label": "Pub Height cm",
-                  "value": "39"
-                },
-                {
-                  "label": "Pub Width cm",
-                  "value": "53"
-                },
-                {
-                  "label": "Image No",
-                  "value": "13231001.jp2"
-                },
-                {
-                  "label": "Download 1",
-                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/195/13231001.jp2 target=_blank>Full Image Download in JP2 Format</a>"
-                },
-                {
-                  "label": "Download 2",
-                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
-                },
-                {
-                  "label": "Authors",
-                  "value": "Thomas Brothers."
-                }
-              ],
-              "thumbnail": {
-                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340101~90108250/full/!96,96/0/default.jpg",
-                "format": "image/jpeg"
-              },
+              "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0018",
+              "height": 1912,
               "images": [
                 {
+                  "@id": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/seq-18/",
                   "@type": "oa:Annotation",
                   "motivation": "sc:painting",
+                  "on": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0018",
                   "resource": {
-                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340101~90108250/full/!1024,1024/0/default.jpg",
+                    "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0018/full/pct:25/0/default.jpg",
                     "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 1912,
                     "service": {
                       "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340101~90108250",
-                      "profile": "http://iiif.io/api/image/2/level1.json",
-                      "protocol": "http://iiif.io/api/image"
+                      "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0018",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
                     },
-                    "format": "image/jpeg",
-                    "width": 24658,
-                    "height": 9543
-                  },
-                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340101~90108250/canvas/c1"
+                    "width": 1612
+                  }
                 }
               ],
-              "otherContent": [
-                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340101~90108250/list/luna"
+              "label": "Page 18",
+              "metadata": [
+                {
+                  "label": "Library of Congress Resource URL",
+                  "value": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/?sp=18"
+                }
               ],
-              "width": 24658,
-              "height": 9543
+              "related": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/?sp=18",
+              "thumbnail": {
+                "@id": "https://tile.loc.gov/storage-services/service/gmd/gmd436m/g4364m/g4364pm/g4364pm_g007471908/00747_1908-0018.gif",
+                "format": "image/jpeg",
+                "height": 150,
+                "width": 126
+              },
+              "type": "sc:Canvas",
+              "width": 1612
             }
-          ]
+          ],
+          "label": "Order of the views"
         }
       ],
-      "logo": {
-        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
-        "format": "image/png"
-      },
-      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~340101~90108250"
+      "thumbnail": [
+        {
+          "@id": "https://tile.loc.gov/storage-services/service/gmd/gmd436m/g4364m/g4364pm/g4364pm_g007471908/00747_1908-0001.gif"
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "viewingHint": "paged"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
@@ -1650,6 +1599,183 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~340102~90108244"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340215~90108360/manifest",
+      "label": "P.A. 112: Resub. PTN. Blk. 2 Subd. No. 7 Seale Tract ...",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~340215~90108360/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340215~90108360/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "P.A. 112: Resub. PTN. Blk. 2 Subd. No. 7 Seale Tract ...",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Thomas Brothers."
+                },
+                {
+                  "label": "Date",
+                  "value": "1925"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "P.A. 112: Resub. PTN. Blk. 2 Subd. No. 7 Seale Tract ..."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Thomas Bros."
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Oakland, Calif."
+                },
+                {
+                  "label": "Type",
+                  "value": "Atlas Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "38"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "48"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "1,200"
+                },
+                {
+                  "label": "Note",
+                  "value": "Map 112. Palo Alto block book."
+                },
+                {
+                  "label": "City",
+                  "value": "Palo Alto (Calif)"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Real property"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Thomas Bros. new block book of Palo Alto and vicinity. Compiled & published by Thomas Bros Map publishers, Oakland. (Cover title) Thomas Bros. Book block."
+                },
+                {
+                  "label": "List No",
+                  "value": "13231.115"
+                },
+                {
+                  "label": "Series No",
+                  "value": "115"
+                },
+                {
+                  "label": "Page No",
+                  "value": "P.A,.112"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Thomas Brothers."
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1925"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Thomas Bros. new block book of Palo Alto and vicinity. Compiled & published by Thomas Bros Map publishers, Oakland. (Cover title) Thomas Bros. Book block."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Thomas Brothers atlas consists of 118 blue line print and a separate section of 34 vicinity maps. Paste down title and color key map on verso of cover. Includes block index. Bolt - fastened maps, in pebbled cloth boards, maroon cloth back strip and slot-headed pins, with cover title in gilt \"Thomas Bro. Block book\". Maps showing streets, address block numbers and lots with dimensions, land ownership, tracts, etc. Date estimated."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "13231.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "City Atlas"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "152"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "39"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "53"
+                },
+                {
+                  "label": "Image No",
+                  "value": "13231115.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/195/13231115.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=https://www.extensis.com/support/geoviewer-9 target=_blank >GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Thomas Brothers."
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340215~90108360/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340215~90108360/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~340215~90108360",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 11274,
+                    "height": 8072
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340215~90108360/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~340215~90108360/list/luna"
+              ],
+              "width": 11274,
+              "height": 8072
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~340215~90108360"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
