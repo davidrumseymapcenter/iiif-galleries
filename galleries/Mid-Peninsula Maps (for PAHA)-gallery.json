@@ -5,540 +5,6 @@
   "label": "Mid-Peninsula Maps (for PAHA)",
   "items": [
     {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78562/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 36"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 1119,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 1119,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 1119,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78581/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 960,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 960,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 960,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78582/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 777,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 777,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 777,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [
-            {
-              "label": "local_note",
-              "value": "[2026-11-26]: \"This map from 1862 shows Rancho Rincon de San Francisquito, and includes an aguajito, which is a small watering hole, and a house labeled as Peña’s. According to archeological evidence, the aguajito is likely the water body that became Lagunita.\n\nSurrounding the aguajito are many trails that cattle used to travel downward to drink water at the Eye of the Horse. The Eye of the Horse is likely a dark colored body of water, which could be the name of the aguajito, or it could be another place where the cattle were watered.\n\nNear the top of the map, above the aguajito, is the Arrastradero Road of the Mission of Santa Clara (not the same as today’s Arastradero Road). Just above Arrastradero Road is San Francisquito Creek, which runs in a similar location today.\n\nThe borders of Rancho Rincon de San Francisquito are defined by the other nearby landholdings. At the top is the house of Antonio Buelna of Rancho San Francisquito. To the right is the house of Mariano Castro, which would be near Mountain View today. Below that is the house of Secondino Robles, which would be near Alma and Ferne today. At the bottom of the map is the House of Gorgonio of Rancho de la Purísima Concepción. Gorgonio was a Native American person who was baptized into the mission and was the original grantee of Rancho de la Purísima Concepción. By the late 1800s, this land holding belonged to Juana Briones. On the left side of the map is Rancho San Emidio in the Cañada del Corte de Madera, which was granted to Máximo Martínez.\""
-            }
-          ],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/79436/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-            ]
-          },
-          "height": 1192,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 1192,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 1192,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [
-            {
-              "label": {
-                "none": [
-                  "Description"
-                ]
-              },
-              "value": {
-                "none": [
-                  "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-                ]
-              }
-            },
-            {
-              "label": "local_note",
-              "value": "[2026-11-26]: Source link is not working, use: https://digicoll.lib.berkeley.edu/record/79436?v=uv#?xywh=-366%2C-38%2C2230%2C1266"
-            }
-          ],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@id": "https://purl.stanford.edu/zx964yr3529/iiif/manifest",
       "@type": "sc:Manifest",
@@ -856,148 +322,6 @@
                     "service": {
                       "@context": "http://iiif.io/api/image/2/context.json",
                       "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0040",
-                      "profile": "http://iiif.io/api/image/2/level2.json"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest",
-      "@type": "sc:Manifest",
-      "label": "Palo Alto Stock Farm, established 1876, discontinued, 1903",
-      "attribution": "Provided by the Stanford University Libraries",
-      "logo": {
-        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        }
-      },
-      "seeAlso": {
-        "@id": "https://purl.stanford.edu/qq519rc8294.mods",
-        "format": "application/mods+xml"
-      },
-      "metadata": [
-        {
-          "label": "Available Online",
-          "value": "<a href='https://purl.stanford.edu/qq519rc8294'>https://purl.stanford.edu/qq519rc8294</a>"
-        },
-        {
-          "label": "Title",
-          "value": "Palo Alto Stock Farm, established 1876, discontinued, 1903"
-        },
-        {
-          "label": "Type",
-          "value": "Maps"
-        },
-        {
-          "label": "Format",
-          "value": "13 x 16 in."
-        },
-        {
-          "label": "Language",
-          "value": "English"
-        },
-        {
-          "label": "Abstract",
-          "value": "Contains ledger indentifying stalls, buildings and places of interest by number"
-        },
-        {
-          "label": "Description",
-          "value": "Digitized by Stanford University Libraries."
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford, Leland, 1824-1893"
-        },
-        {
-          "label": "Subject",
-          "value": "Palo Alto Stock Farm (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford (Calif.)"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°12′13″W -- 122°09′00″W / 37°29′13″N -- 37°24′54″N"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°12′14″W -- 122°09′01″W / 37°29′13″N -- 37°24′54″N"
-        },
-        {
-          "label": "Identifier",
-          "value": "Source ID: sc1049_m151"
-        },
-        {
-          "label": "Identifier",
-          "value": "https://purl.stanford.edu/qq519rc8294"
-        },
-        {
-          "label": "Relation",
-          "value": "Stanford University map collection : 1853-1998"
-        },
-        {
-          "label": "Record published",
-          "value": "2026-08-01"
-        }
-      ],
-      "description": "Digitized by Stanford University Libraries.",
-      "thumbnail": {
-        "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001/full/!400,400/0/default.jpg",
-        "@type": "dctypes:Image",
-        "format": "image/jpeg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        },
-        "width": 309,
-        "height": 400
-      },
-      "sequences": [
-        {
-          "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest#sequence-1",
-          "@type": "sc:Sequence",
-          "label": "Current order",
-          "viewingDirection": "left-to-right",
-          "canvases": [
-            {
-              "@id": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
-              "@type": "sc:Canvas",
-              "label": "Image 2",
-              "height": 10260,
-              "width": 8079,
-              "rendering": [
-                {
-                  "@id": "https://stacks.stanford.edu/file/qq519rc8294/qq519rc8294_00_0002.jp2",
-                  "label": "Original source file (14.9 MB)",
-                  "format": "image/jp2"
-                }
-              ],
-              "images": [
-                {
-                  "@id": "https://purl.stanford.edu/qq519rc8294/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fqq519rc8294-qq519rc8294_2%2Fqq519rc8294_00_0002.jp2",
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "on": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
-                  "resource": {
-                    "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002/full/full/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "format": "image/jpeg",
-                    "height": 10260,
-                    "width": 8079,
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002",
                       "profile": "http://iiif.io/api/image/2/level2.json"
                     }
                   }
@@ -1886,6 +1210,116 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~373495~90140227"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://www.loc.gov/item/sanborn00747_005/manifest.json",
+      "@type": "sc:Manifest",
+      "attribution": "Provided by the Library of Congress",
+      "description": "May 1908. 23 sheet(s).",
+      "label": "Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California.",
+      "logo": "https://loc.gov/static/images/logo-loc-new-branding.svg",
+      "metadata": [
+        {
+          "label": "APA Citation Style",
+          "value": "(1908) <cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May. [Map] Retrieved from the Library of Congress, https://www.loc.gov/item/sanborn00747_005/."
+        },
+        {
+          "label": "MLA Citation Style",
+          "value": "<cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May, 1908. Map. Retrieved from the Library of Congress, &lt;www.loc.gov/item/sanborn00747_005/&gt;."
+        },
+        {
+          "label": "Chicago Citation Style",
+          "value": "<cite>Sanborn Fire Insurance Map from Palo Alto, Santa Clara County, California</cite>. Sanborn Map Company, May, 1908. Map. https://www.loc.gov/item/sanborn00747_005/."
+        },
+        {
+          "label": "Contributors",
+          "value": ""
+        },
+        {
+          "label": "Created Published",
+          "value": [
+            "Sanborn Map Company, May 1908"
+          ]
+        },
+        {
+          "label": "Original Format",
+          "value": [
+            "map"
+          ]
+        },
+        {
+          "label": "Subjects",
+          "value": []
+        },
+        {
+          "label": "Online Format",
+          "value": [
+            "image"
+          ]
+        },
+        {
+          "label": "Item Url",
+          "value": "https://www.loc.gov/item/sanborn00747_005/"
+        }
+      ],
+      "navDate": null,
+      "seeAlso": [],
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0001",
+              "height": 1912,
+              "images": [
+                {
+                  "@id": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/seq-1/",
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "on": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0001",
+                  "resource": {
+                    "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0001/full/pct:25/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 1912,
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://tile.loc.gov/image-services/iiif/service:gmd:gmd436m:g4364m:g4364pm:g4364pm_g007471908:00747_1908-0001",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
+                    },
+                    "width": 1612
+                  }
+                }
+              ],
+              "label": "Page 1",
+              "metadata": [
+                {
+                  "label": "Library of Congress Resource URL",
+                  "value": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/?sp=1"
+                }
+              ],
+              "related": "https://www.loc.gov/resource/g4364pm.g4364pm_g007471908/?sp=1",
+              "thumbnail": {
+                "@id": "https://tile.loc.gov/storage-services/service/gmd/gmd436m/g4364m/g4364pm/g4364pm_g007471908/00747_1908-0001.gif",
+                "format": "image/jpeg",
+                "height": 150,
+                "width": 126
+              },
+              "type": "sc:Canvas",
+              "width": 1612
+            }
+          ],
+          "label": "Order of the views"
+        }
+      ],
+      "thumbnail": [
+        {
+          "@id": "https://tile.loc.gov/storage-services/service/gmd/gmd436m/g4364m/g4364pm/g4364pm_g007471908/00747_1908-0001.gif"
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "viewingHint": "paged"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
@@ -4271,6 +3705,269 @@
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~329454~90097917"
     },
     {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "homepage": [
+        {
+          "format": "text/html",
+          "id": "https://archive.org/details/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers",
+          "label": {
+            "en": [
+              "Item Page on Internet Archive"
+            ]
+          },
+          "type": "Text"
+        }
+      ],
+      "id": "https://iiif.archive.org/iiif/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/manifest.json",
+      "items": [
+        {
+          "height": 2310,
+          "id": "https://iiif.archive.org/iiif/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/canvas",
+          "items": [
+            {
+              "id": "https://iiif.archive.org/iiif/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/annotationPage/1",
+              "items": [
+                {
+                  "body": {
+                    "format": "image/jpeg",
+                    "height": 2310,
+                    "id": "https://iiif.archive.org/image/iiif/3/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers%2FPulsaPlanForInstallation55LightsAnd55PolyplanarSpeakersCodingDotsOnMapOfBostonPublicGarden1968.jpg/full/max/0/default.jpg",
+                    "service": [
+                      {
+                        "id": "https://iiif.archive.org/image/iiif/3/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers%2FPulsaPlanForInstallation55LightsAnd55PolyplanarSpeakersCodingDotsOnMapOfBostonPublicGarden1968.jpg",
+                        "profile": "level2",
+                        "type": "ImageService3"
+                      }
+                    ],
+                    "type": "Image",
+                    "width": 3561
+                  },
+                  "id": "https://iiif.archive.org/iiif/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/annotation/1",
+                  "motivation": "painting",
+                  "target": "https://iiif.archive.org/iiif/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/canvas",
+                  "type": "Annotation"
+                }
+              ],
+              "type": "AnnotationPage"
+            }
+          ],
+          "label": {
+            "none": [
+              "1"
+            ]
+          },
+          "type": "Canvas",
+          "width": 3561
+        }
+      ],
+      "label": {
+        "none": [
+          "Image - Pulsa, Plan for installation, 55 lights and 55 polyplanar speakers, Coding dots on map of Boston Public Garden, 1968"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "mediatype"
+            ]
+          },
+          "value": {
+            "none": [
+              "image"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "collection"
+            ]
+          },
+          "value": {
+            "none": [
+              "ourmedia",
+              "community"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Image - Pulsa, Plan for installation, 55 lights and 55 polyplanar speakers, Coding dots on map of Boston Public Garden, 1968"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "subject"
+            ]
+          },
+          "value": {
+            "none": [
+              "Boston Public Garden; Pulsa Group"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "Pulsa Group"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "identifier"
+            ]
+          },
+          "value": {
+            "none": [
+              "Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "addeddate"
+            ]
+          },
+          "value": {
+            "none": [
+              "2014-01-22 00:49:49.850994"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "date"
+            ]
+          },
+          "value": {
+            "none": [
+              "1968"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "year"
+            ]
+          },
+          "value": {
+            "none": [
+              "1968"
+            ]
+          }
+        }
+      ],
+      "partOf": [
+        {
+          "id": "https://iiif.archive.org/iiif/ourmedia/collection.json",
+          "type": "Collection"
+        },
+        {
+          "id": "https://iiif.archive.org/iiif/community/collection.json",
+          "type": "Collection"
+        }
+      ],
+      "provider": [
+        {
+          "homepage": [
+            {
+              "format": "text/html",
+              "id": "https://archive.org",
+              "label": {
+                "en": [
+                  "Internet Archive Homepage"
+                ]
+              },
+              "type": "Text"
+            }
+          ],
+          "id": "https://archive.org",
+          "label": {
+            "en": [
+              "The Internet Archive"
+            ]
+          },
+          "logo": [
+            {
+              "format": "image/png",
+              "height": 79,
+              "id": "https://archive.org/images/glogo.png",
+              "type": "Image",
+              "width": 79
+            }
+          ],
+          "type": "Agent"
+        }
+      ],
+      "rendering": [
+        {
+          "format": "application/x-bittorrent",
+          "id": "https://archive.org/download/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers_archive.torrent",
+          "label": {
+            "en": [
+              "Archive BitTorrent"
+            ]
+          },
+          "type": "Dataset"
+        }
+      ],
+      "rights": "http://creativecommons.org/licenses/by/4.0/",
+      "seeAlso": [
+        {
+          "format": "application/json",
+          "id": "https://archive.org/metadata/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers",
+          "label": {
+            "en": [
+              "Item Metadata"
+            ]
+          },
+          "type": "Metadata"
+        }
+      ],
+      "summary": {
+        "none": [
+          "Pulsa, Plan for installation, 55 lights and 55 polyplanar speakers, Coding dots on map of Boston Public Garden, 1968"
+        ]
+      },
+      "thumbnail": [
+        {
+          "format": "image/jpeg",
+          "height": 125,
+          "id": "https://iiif.archive.org/image/iiif/2/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers%2fPulsaPlanForInstallation55LightsAnd55PolyplanarSpeakersCodingDotsOnMapOfBostonPublicGarden1968_thumb.jpg/full/192,/0/default.jpg",
+          "service": [
+            {
+              "@id": "https://iiif.archive.org/image/iiif/2/Image-PulsaPlanForInstallation55LightsAnd55PolyplanarSpeakers%2FPulsaPlanForInstallation55LightsAnd55PolyplanarSpeakersCodingDotsOnMapOfBostonPublicGarden1968_thumb.jpg",
+              "@type": "ImageService2",
+              "format": "image/jpeg",
+              "profile": "http://iiif.io/api/image/2/level2.json"
+            }
+          ],
+          "type": "Image",
+          "width": 192
+        }
+      ],
+      "type": "Manifest"
+    },
+    {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~328307~90096794/manifest",
@@ -5402,6 +5099,682 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~329866~90098310"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78562/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 36"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 1119,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 1119,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 1119,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78581/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 960,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 960,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 960,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78582/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 777,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 777,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 777,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [
+            {
+              "label": "local_note",
+              "value": "[2026-11-26]: \"This map from 1862 shows Rancho Rincon de San Francisquito, and includes an aguajito, which is a small watering hole, and a house labeled as Peña’s. According to archeological evidence, the aguajito is likely the water body that became Lagunita.\n\nSurrounding the aguajito are many trails that cattle used to travel downward to drink water at the Eye of the Horse. The Eye of the Horse is likely a dark colored body of water, which could be the name of the aguajito, or it could be another place where the cattle were watered.\n\nNear the top of the map, above the aguajito, is the Arrastradero Road of the Mission of Santa Clara (not the same as today’s Arastradero Road). Just above Arrastradero Road is San Francisquito Creek, which runs in a similar location today.\n\nThe borders of Rancho Rincon de San Francisquito are defined by the other nearby landholdings. At the top is the house of Antonio Buelna of Rancho San Francisquito. To the right is the house of Mariano Castro, which would be near Mountain View today. Below that is the house of Secondino Robles, which would be near Alma and Ferne today. At the bottom of the map is the House of Gorgonio of Rancho de la Purísima Concepción. Gorgonio was a Native American person who was baptized into the mission and was the original grantee of Rancho de la Purísima Concepción. By the late 1800s, this land holding belonged to Juana Briones. On the left side of the map is Rancho San Emidio in the Cañada del Corte de Madera, which was granted to Máximo Martínez.\""
+            }
+          ],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/79436/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+            ]
+          },
+          "height": 1192,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 1192,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 1192,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [
+            {
+              "label": {
+                "none": [
+                  "Description"
+                ]
+              },
+              "value": {
+                "none": [
+                  "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+                ]
+              }
+            },
+            {
+              "label": "local_note",
+              "value": "[2026-11-26]: Source link is not working, use: https://digicoll.lib.berkeley.edu/record/79436?v=uv#?xywh=-366%2C-38%2C2230%2C1266"
+            }
+          ],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest",
+      "@type": "sc:Manifest",
+      "label": "Palo Alto Stock Farm, established 1876, discontinued, 1903",
+      "attribution": "Provided by the Stanford University Libraries",
+      "logo": {
+        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        }
+      },
+      "seeAlso": {
+        "@id": "https://purl.stanford.edu/qq519rc8294.mods",
+        "format": "application/mods+xml"
+      },
+      "metadata": [
+        {
+          "label": "Available Online",
+          "value": "<a href='https://purl.stanford.edu/qq519rc8294'>https://purl.stanford.edu/qq519rc8294</a>"
+        },
+        {
+          "label": "Title",
+          "value": "Palo Alto Stock Farm, established 1876, discontinued, 1903"
+        },
+        {
+          "label": "Type",
+          "value": "Maps"
+        },
+        {
+          "label": "Format",
+          "value": "13 x 16 in."
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Abstract",
+          "value": "Contains ledger indentifying stalls, buildings and places of interest by number"
+        },
+        {
+          "label": "Description",
+          "value": "Digitized by Stanford University Libraries."
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford, Leland, 1824-1893"
+        },
+        {
+          "label": "Subject",
+          "value": "Palo Alto Stock Farm (Calif.)"
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford (Calif.)"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°12′13″W -- 122°09′00″W / 37°29′13″N -- 37°24′54″N"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°12′14″W -- 122°09′01″W / 37°29′13″N -- 37°24′54″N"
+        },
+        {
+          "label": "Identifier",
+          "value": "Source ID: sc1049_m151"
+        },
+        {
+          "label": "Identifier",
+          "value": "https://purl.stanford.edu/qq519rc8294"
+        },
+        {
+          "label": "Relation",
+          "value": "Stanford University map collection : 1853-1998"
+        },
+        {
+          "label": "Record published",
+          "value": "2026-08-01"
+        }
+      ],
+      "description": "Digitized by Stanford University Libraries.",
+      "thumbnail": {
+        "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001/full/!400,400/0/default.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        },
+        "width": 309,
+        "height": 400
+      },
+      "sequences": [
+        {
+          "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest#sequence-1",
+          "@type": "sc:Sequence",
+          "label": "Current order",
+          "viewingDirection": "left-to-right",
+          "canvases": [
+            {
+              "@id": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
+              "@type": "sc:Canvas",
+              "label": "Image 2",
+              "height": 10260,
+              "width": 8079,
+              "rendering": [
+                {
+                  "@id": "https://stacks.stanford.edu/file/qq519rc8294/qq519rc8294_00_0002.jp2",
+                  "label": "Original source file (14.9 MB)",
+                  "format": "image/jp2"
+                }
+              ],
+              "images": [
+                {
+                  "@id": "https://purl.stanford.edu/qq519rc8294/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fqq519rc8294-qq519rc8294_2%2Fqq519rc8294_00_0002.jp2",
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "on": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
+                  "resource": {
+                    "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002/full/full/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 10260,
+                    "width": 8079,
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
     }
   ]
 }
