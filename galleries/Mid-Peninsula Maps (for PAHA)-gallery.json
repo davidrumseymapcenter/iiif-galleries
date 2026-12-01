@@ -1228,6 +1228,207 @@
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~21644~660085/manifest",
+      "label": "Title Page: Santa Clara County atlas map.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~21644~660085/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~21644~660085/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Title Page: Santa Clara County atlas map.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Thompson & West"
+                },
+                {
+                  "label": "Date",
+                  "value": "1876"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Title Page: Santa Clara County atlas map."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Thompson & West"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "San Francisco"
+                },
+                {
+                  "label": "Type",
+                  "value": "Title Page"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "45"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "38"
+                },
+                {
+                  "label": "Note",
+                  "value": "Illustrated title page. Maps in full color. Atlas is bound in half leather brown cloth covered boards with \"New historical atlas of Santa Clara Co. California. Illustrated. Thompson & West 1876\" stamped in gilt on the front cover and blind stamped on the back. David Rumsey Collection copy includes 3 ms. letters regarding the Almaden Mine view dispute."
+                },
+                {
+                  "label": "Reference",
+                  "value": "Phillips, 1464; LeGear. Atlases of the United States, L 478."
+                },
+                {
+                  "label": "State/Province",
+                  "value": "California"
+                },
+                {
+                  "label": "County",
+                  "value": "Santa Clara County (Calif.)"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Historical"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "(Title Page to) Historical atlas map of Santa Clara County, California. Compiled, drawn and published from personal examinations and surveys by Thompson & West, San Francisco, Cala. 1876. Thos. Hunter Pr. Phil. N. Friend, Engr. Philad. C.L. Smith, Del."
+                },
+                {
+                  "label": "List No",
+                  "value": "2256B"
+                },
+                {
+                  "label": "Series No",
+                  "value": "2"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Friend, N."
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Healey, Charles T. (Charles Terraine)"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Hunter, Thomas"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Smith, C.L."
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Thompson & West"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1876"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Historical atlas map of Santa Clara County, California. Compiled, drawn and published from personal examinations and surveys by Thompson & West, San Francisco, Cala. 1876. Thos. Hunter Pr. Phil. N. Friend, Engr. Philad. C.L. Smith, Del."
+                },
+                {
+                  "label": "Pub Reference",
+                  "value": "Phillips, 1464; LeGear. Atlases of the United States, L 478."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "See note field above."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "2256.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "County Atlas"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "20"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "45"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "39"
+                },
+                {
+                  "label": "Image No",
+                  "value": "2256B"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/D0066/2256B.sid target=_blank>Full Image Download in MrSID Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Thompson & West"
+                },
+                {
+                  "label": "Collection",
+                  "value": "Rumsey Collection"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~21644~660085/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~21644~660085/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~21644~660085",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 4691,
+                    "height": 5660
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~21644~660085/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~21644~660085/list/luna"
+              ],
+              "width": 4691,
+              "height": 5660
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~21644~660085"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~21650~660013/manifest",
       "label": "Santa Clara Co. 1.",
       "attribution": "David Rumsey Historical Map Collection",
