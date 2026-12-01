@@ -6,6 +6,145 @@
   "items": [
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://purl.stanford.edu/cd224fc9074/iiif/manifest",
+      "@type": "sc:Manifest",
+      "label": "Typus Orbis Terrarum",
+      "attribution": "Property rights reside with the repository, Copyright © Stanford University. Images may be reproduced or transmitted, but not for commercial use. For commercial use or commercial republication, contact rumseymapcenter@stanford.edu This work is licensed under a Creative Commons License. By downloading any images from this site, you agree to the terms of that license.",
+      "logo": {
+        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        }
+      },
+      "license": "https://creativecommons.org/licenses/by-nc-sa/3.0/legalcode",
+      "seeAlso": {
+        "@id": "https://purl.stanford.edu/cd224fc9074.mods",
+        "format": "application/mods+xml"
+      },
+      "metadata": [
+        {
+          "label": "Available Online",
+          "value": "<a href='https://purl.stanford.edu/cd224fc9074'>https://purl.stanford.edu/cd224fc9074</a>"
+        },
+        {
+          "label": "Title",
+          "value": "Typus Orbis Terrarum"
+        },
+        {
+          "label": "Contributor",
+          "value": "Ortelius"
+        },
+        {
+          "label": "Type",
+          "value": "Map"
+        },
+        {
+          "label": "Format",
+          "value": "1 map : hand colored ; 19.5 x 14 in"
+        },
+        {
+          "label": "Description",
+          "value": "Old color example of the first edition of Ortelius' famous world map. Ortelius' world map is one of the most important and widely disseminated maps of the second half of the 16th Century, forming the base model for a number of other contemporary maps. The present example is from the earliest state of the map, which can be identifed by the signature of the engraver, Fransciscus Hogenbergus (Franz Hogenberg) below the Cicero quote (center right), and the lack of any evidence of cracking in the lower left part of the plate. The map is drawn from Gerard Mercator's 1569 wall map of the World, Gastaldi's 1561 world map, and Diego Gutierrez' portolan map of the Atlantic. On the verso, Ortelius mentions in his Catalogus Auctorum that he also apparently had access to and drew upon the world maps by Peter ab Aggere from Mechelen, Sebastian Cabotus from Venice, Laurentius Fries from Antwerp, Jacobus Gastaldi, Gemma Frisius from Antwerp, Guicciardinus from Antwerp, Doco ab Hemminga Frisius, and Orontius Finæus from Paris. The coastline of South America includes the extra bulge, which would be removed in state 2 (1585). Both the Northwest & Northeast Passages are shown quite boldly, although based completely upon myth and conjecture. A massive Terra Australis Nondum Cognita is shown with equally bold conjecture in the Southern Hemisphere. South America is shown in its potato configuration, as is the case in the first edition of this map. An elongated Northwest Coast of America is shown, along with Anian. Civola is shown, along with Quivira. Includes several sea monsters, a sailing ship and other decorative embellishments. A fine full color example. The present example shows early signs of the crack which required the replacement of the map several years later."
+        },
+        {
+          "label": "Description",
+          "value": "Map shows World."
+        },
+        {
+          "label": "Description",
+          "value": "Condition description: Old Color. Expertly repaired tear near lower left centerfold. Evidence of old misfolds."
+        },
+        {
+          "label": "citation/reference",
+          "value": "Shirley 122, Van Den Broeke 1, Meurer p. 35, Karrow 56/17, 37/1 p. 389-392, 285-287."
+        },
+        {
+          "label": "Subject",
+          "value": "World Maps"
+        },
+        {
+          "label": "Coverage",
+          "value": "Scale not determined"
+        },
+        {
+          "label": "Date",
+          "value": "1574"
+        },
+        {
+          "label": "Identifier",
+          "value": "https://purl.stanford.edu/cd224fc9074"
+        },
+        {
+          "label": "Relation",
+          "value": "The Barry Lawrence Ruderman Map Collection"
+        },
+        {
+          "label": "Record published",
+          "value": "2023-12-08"
+        }
+      ],
+      "description": "Old color example of the first edition of Ortelius' famous world map. Ortelius' world map is one of the most important and widely disseminated maps of the second half of the 16th Century, forming the base model for a number of other contemporary maps. The present example is from the earliest state of the map, which can be identifed by the signature of the engraver, Fransciscus Hogenbergus (Franz Hogenberg) below the Cicero quote (center right), and the lack of any evidence of cracking in the lower left part of the plate. The map is drawn from Gerard Mercator's 1569 wall map of the World, Gastaldi's 1561 world map, and Diego Gutierrez' portolan map of the Atlantic. On the verso, Ortelius mentions in his Catalogus Auctorum that he also apparently had access to and drew upon the world maps by Peter ab Aggere from Mechelen, Sebastian Cabotus from Venice, Laurentius Fries from Antwerp, Jacobus Gastaldi, Gemma Frisius from Antwerp, Guicciardinus from Antwerp, Doco ab Hemminga Frisius, and Orontius Finæus from Paris. The coastline of South America includes the extra bulge, which would be removed in state 2 (1585). Both the Northwest & Northeast Passages are shown quite boldly, although based completely upon myth and conjecture. A massive Terra Australis Nondum Cognita is shown with equally bold conjecture in the Southern Hemisphere. South America is shown in its potato configuration, as is the case in the first edition of this map. An elongated Northwest Coast of America is shown, along with Anian. Civola is shown, along with Quivira. Includes several sea monsters, a sailing ship and other decorative embellishments. A fine full color example. The present example shows early signs of the crack which required the replacement of the map several years later.",
+      "thumbnail": {
+        "@id": "https://stacks.stanford.edu/image/iiif/cd224fc9074%2F38109/full/!400,400/0/default.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/cd224fc9074%2F38109",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        },
+        "width": 400,
+        "height": 283
+      },
+      "sequences": [
+        {
+          "@id": "https://purl.stanford.edu/cd224fc9074/iiif/manifest#sequence-1",
+          "@type": "sc:Sequence",
+          "label": "Current order",
+          "viewingDirection": "left-to-right",
+          "canvases": [
+            {
+              "@id": "https://purl.stanford.edu/cd224fc9074/iiif/canvas/cocina-fileSet-cd224fc9074-cd224fc9074_1",
+              "@type": "sc:Canvas",
+              "label": "Image 1",
+              "height": 2976,
+              "width": 4212,
+              "rendering": [
+                {
+                  "@id": "https://stacks.stanford.edu/file/cd224fc9074/38109.jp2",
+                  "label": "Original source file (2.27 MB)",
+                  "format": "image/jp2"
+                }
+              ],
+              "images": [
+                {
+                  "@id": "https://purl.stanford.edu/cd224fc9074/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fcd224fc9074-cd224fc9074_1%2F38109.jp2",
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "on": "https://purl.stanford.edu/cd224fc9074/iiif/canvas/cocina-fileSet-cd224fc9074-cd224fc9074_1",
+                  "resource": {
+                    "@id": "https://stacks.stanford.edu/image/iiif/cd224fc9074%2F38109/full/full/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 2976,
+                    "width": 4212,
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://stacks.stanford.edu/image/iiif/cd224fc9074%2F38109",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~286222~90058740/manifest",
       "label": "Carta Marina Nuova Tavola",
@@ -747,6 +886,203 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~24117~870131"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~24116~870130/manifest",
+      "label": "S. Atlantic discoveries.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~24116~870130/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~24116~870130/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "S. Atlantic discoveries.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Cook, James, 1728-1779"
+                },
+                {
+                  "label": "Date",
+                  "value": "1777"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "S. Atlantic discoveries."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "W. Strahan and T. Cadell"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "London"
+                },
+                {
+                  "label": "Type",
+                  "value": "Book Map"
+                },
+                {
+                  "label": "Type",
+                  "value": "Chart Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "33"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "34"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "4,500,000"
+                },
+                {
+                  "label": "Note",
+                  "value": "Engraved nautical chart. Relief shown by hachures; soundings in fathoms. Covers area between South Georgia and the South Sandwich Islands. Shows ship's track. Oriented with north toward bottom."
+                },
+                {
+                  "label": "Reference",
+                  "value": "David, A. The charts and coastal views of Captain Cook's voyages, 2.250A; Mitchell, 1336."
+                },
+                {
+                  "label": "World Area",
+                  "value": "Antarctica"
+                },
+                {
+                  "label": "Region",
+                  "value": "South Georgia and South Sandwich Islands"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "Chart of the discoveries made in the South Atlantic Ocean in his majesty's ship Resolution, under the command of Captain Cook in Jany. 1775. J. Russell sculp. No. IV. Published Febry. 1st, 1777 by Wm. Strahan in New Street, Shoe Lane & Thos. Cadell in the Strand, London."
+                },
+                {
+                  "label": "List No",
+                  "value": "3404.063"
+                },
+                {
+                  "label": "Series No",
+                  "value": "64"
+                },
+                {
+                  "label": "Page No",
+                  "value": "v. 2 (facing p. 210)"
+                },
+                {
+                  "label": "Engraver or Printer",
+                  "value": "Russell, John"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Cook, James, 1728-1779"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1777"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "A voyage towards the South Pole, and round the World. Performed in His Majesty's ships the Resolution and Adventure, in the years 1772, 1773, 1774, and 1775. Written by James Cook, Commander of the Resolution ... In two volumes illustrated with maps and charts ... The second edition. London: Printed for W. Strahan; and T. Cadell in the Strand. MDCCLXXVII."
+                },
+                {
+                  "label": "Pub Reference",
+                  "value": "Mitchell 1217."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "See note field above."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "3404.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Exploration Book"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "15"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "30"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Image No",
+                  "value": "3404063"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/D0087/3404063.sid target=_blank>Full Image Download in MrSID Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Cook, James, 1728-1779"
+                },
+                {
+                  "label": "Collection",
+                  "value": "Rumsey Collection"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~24116~870130/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~24116~870130/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~24116~870130",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 6028,
+                    "height": 4498
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~24116~870130/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~24116~870130/list/luna"
+              ],
+              "width": 6028,
+              "height": 4498
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~24116~870130"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",

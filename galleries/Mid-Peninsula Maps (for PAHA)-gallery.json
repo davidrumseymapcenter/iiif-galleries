@@ -5,6 +5,540 @@
   "label": "Mid-Peninsula Maps (for PAHA)",
   "items": [
     {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78562/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 36"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 1119,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 1119,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 1119,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78582/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 777,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 777,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 777,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [
+            {
+              "label": "local_note",
+              "value": "[2026-11-26]: \"This map from 1862 shows Rancho Rincon de San Francisquito, and includes an aguajito, which is a small watering hole, and a house labeled as Peña’s. According to archeological evidence, the aguajito is likely the water body that became Lagunita.\n\nSurrounding the aguajito are many trails that cattle used to travel downward to drink water at the Eye of the Horse. The Eye of the Horse is likely a dark colored body of water, which could be the name of the aguajito, or it could be another place where the cattle were watered.\n\nNear the top of the map, above the aguajito, is the Arrastradero Road of the Mission of Santa Clara (not the same as today’s Arastradero Road). Just above Arrastradero Road is San Francisquito Creek, which runs in a similar location today.\n\nThe borders of Rancho Rincon de San Francisquito are defined by the other nearby landholdings. At the top is the house of Antonio Buelna of Rancho San Francisquito. To the right is the house of Mariano Castro, which would be near Mountain View today. Below that is the house of Secondino Robles, which would be near Alma and Ferne today. At the bottom of the map is the House of Gorgonio of Rancho de la Purísima Concepción. Gorgonio was a Native American person who was baptized into the mission and was the original grantee of Rancho de la Purísima Concepción. By the late 1800s, this land holding belonged to Juana Briones. On the left side of the map is Rancho San Emidio in the Cañada del Corte de Madera, which was granted to Máximo Martínez.\""
+            }
+          ],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/78581/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              null
+            ]
+          },
+          "height": 960,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 960,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 960,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/3/context.json",
+      "id": "https://digicoll.lib.berkeley.edu/record/79436/export/iiif_manifest",
+      "type": "Manifest",
+      "label": {
+        "none": [
+          "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+        ]
+      },
+      "metadata": [
+        {
+          "label": {
+            "none": [
+              "Title"
+            ]
+          },
+          "value": {
+            "none": [
+              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Creator"
+            ]
+          },
+          "value": {
+            "none": [
+              "United States. District Court (California : Northern District). Land case. 81"
+            ]
+          }
+        },
+        {
+          "label": {
+            "none": [
+              "Collections"
+            ]
+          },
+          "value": {
+            "none": [
+              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
+            ]
+          }
+        }
+      ],
+      "viewingDirection": "left-to-right",
+      "behavior": [
+        "paged"
+      ],
+      "items": [
+        {
+          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
+          "type": "Canvas",
+          "label": {
+            "none": [
+              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+            ]
+          },
+          "height": 1192,
+          "width": 1500,
+          "items": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/page/0",
+              "type": "AnnotationPage",
+              "items": [
+                {
+                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/image/0",
+                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
+                  "type": "Annotation",
+                  "motivation": "painting",
+                  "body": {
+                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                    "type": "Image",
+                    "format": "image/jpeg",
+                    "height": 1192,
+                    "width": 1500,
+                    "service": [
+                      {
+                        "@context": "http://iiif.io/api/image/2/context.json",
+                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                        "@type": "ImageService2",
+                        "height": 1192,
+                        "width": 1500,
+                        "profile": "http://iiif.io/api/image/2/level2.json",
+                        "protocol": "http://iiif.io/api/image",
+                        "tiles": [
+                          {
+                            "scaleFactors": [
+                              1,
+                              2,
+                              4,
+                              8,
+                              16,
+                              32
+                            ],
+                            "width": 1024
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ],
+          "annotations": [],
+          "metadata": [
+            {
+              "label": {
+                "none": [
+                  "Description"
+                ]
+              },
+              "value": {
+                "none": [
+                  "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
+                ]
+              }
+            },
+            {
+              "label": "local_note",
+              "value": "[2026-11-26]: Source link is not working, use: https://digicoll.lib.berkeley.edu/record/79436?v=uv#?xywh=-366%2C-38%2C2230%2C1266"
+            }
+          ],
+          "thumbnail": [
+            {
+              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg/full/90,/0/default.jpg",
+              "type": "Image",
+              "service": [
+                {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
+                  "@type": "ImageService2",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "rendering": [],
+      "service": []
+    },
+    {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@id": "https://purl.stanford.edu/zx964yr3529/iiif/manifest",
       "@type": "sc:Manifest",
@@ -322,6 +856,148 @@
                     "service": {
                       "@context": "http://iiif.io/api/image/2/context.json",
                       "@id": "https://stacks.stanford.edu/image/iiif/mh478rs8483%2Fmh478rs8483_00_0040",
+                      "profile": "http://iiif.io/api/image/2/level2.json"
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest",
+      "@type": "sc:Manifest",
+      "label": "Palo Alto Stock Farm, established 1876, discontinued, 1903",
+      "attribution": "Provided by the Stanford University Libraries",
+      "logo": {
+        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        }
+      },
+      "seeAlso": {
+        "@id": "https://purl.stanford.edu/qq519rc8294.mods",
+        "format": "application/mods+xml"
+      },
+      "metadata": [
+        {
+          "label": "Available Online",
+          "value": "<a href='https://purl.stanford.edu/qq519rc8294'>https://purl.stanford.edu/qq519rc8294</a>"
+        },
+        {
+          "label": "Title",
+          "value": "Palo Alto Stock Farm, established 1876, discontinued, 1903"
+        },
+        {
+          "label": "Type",
+          "value": "Maps"
+        },
+        {
+          "label": "Format",
+          "value": "13 x 16 in."
+        },
+        {
+          "label": "Language",
+          "value": "English"
+        },
+        {
+          "label": "Abstract",
+          "value": "Contains ledger indentifying stalls, buildings and places of interest by number"
+        },
+        {
+          "label": "Description",
+          "value": "Digitized by Stanford University Libraries."
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford, Leland, 1824-1893"
+        },
+        {
+          "label": "Subject",
+          "value": "Palo Alto Stock Farm (Calif.)"
+        },
+        {
+          "label": "Subject",
+          "value": "Stanford (Calif.)"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°12′13″W -- 122°09′00″W / 37°29′13″N -- 37°24′54″N"
+        },
+        {
+          "label": "Coverage",
+          "value": "122°12′14″W -- 122°09′01″W / 37°29′13″N -- 37°24′54″N"
+        },
+        {
+          "label": "Identifier",
+          "value": "Source ID: sc1049_m151"
+        },
+        {
+          "label": "Identifier",
+          "value": "https://purl.stanford.edu/qq519rc8294"
+        },
+        {
+          "label": "Relation",
+          "value": "Stanford University map collection : 1853-1998"
+        },
+        {
+          "label": "Record published",
+          "value": "2026-08-01"
+        }
+      ],
+      "description": "Digitized by Stanford University Libraries.",
+      "thumbnail": {
+        "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001/full/!400,400/0/default.jpg",
+        "@type": "dctypes:Image",
+        "format": "image/jpeg",
+        "service": {
+          "@context": "http://iiif.io/api/image/2/context.json",
+          "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001",
+          "profile": "http://iiif.io/api/image/2/level2.json"
+        },
+        "width": 309,
+        "height": 400
+      },
+      "sequences": [
+        {
+          "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest#sequence-1",
+          "@type": "sc:Sequence",
+          "label": "Current order",
+          "viewingDirection": "left-to-right",
+          "canvases": [
+            {
+              "@id": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
+              "@type": "sc:Canvas",
+              "label": "Image 2",
+              "height": 10260,
+              "width": 8079,
+              "rendering": [
+                {
+                  "@id": "https://stacks.stanford.edu/file/qq519rc8294/qq519rc8294_00_0002.jp2",
+                  "label": "Original source file (14.9 MB)",
+                  "format": "image/jp2"
+                }
+              ],
+              "images": [
+                {
+                  "@id": "https://purl.stanford.edu/qq519rc8294/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fqq519rc8294-qq519rc8294_2%2Fqq519rc8294_00_0002.jp2",
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "on": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
+                  "resource": {
+                    "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002/full/full/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "format": "image/jpeg",
+                    "height": 10260,
+                    "width": 8079,
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002",
                       "profile": "http://iiif.io/api/image/2/level2.json"
                     }
                   }
@@ -1965,183 +2641,6 @@
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
-      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/manifest",
-      "label": "Dumbarton Bridge",
-      "attribution": "David Rumsey Historical Map Collection",
-      "service": {
-        "@context": "http://iiif.io/api/search/1/context.json",
-        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~290451~90062056/search",
-        "profile": "http://iiif.io/api/search/1/search"
-      },
-      "sequences": [
-        {
-          "@type": "sc:Sequence",
-          "canvases": [
-            {
-              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/canvas/c1",
-              "@type": "sc:Canvas",
-              "label": "Dumbarton Bridge",
-              "description": "",
-              "metadata": [
-                {
-                  "label": "Author",
-                  "value": "Nahl Studios"
-                },
-                {
-                  "label": "Author",
-                  "value": "Dambarton Bridge Company"
-                },
-                {
-                  "label": "Date",
-                  "value": "1930"
-                },
-                {
-                  "label": "Short Title",
-                  "value": "Dumbarton Bridge"
-                },
-                {
-                  "label": "Publisher",
-                  "value": "Nahl Studios"
-                },
-                {
-                  "label": "Publisher Location",
-                  "value": "San Francisco, Calif."
-                },
-                {
-                  "label": "Type",
-                  "value": "Pocket Map"
-                },
-                {
-                  "label": "Obj Height cm",
-                  "value": "22"
-                },
-                {
-                  "label": "Obj Width cm",
-                  "value": "30"
-                },
-                {
-                  "label": "Scale 1",
-                  "value": "None shown"
-                },
-                {
-                  "label": "Note",
-                  "value": "Birds-eye-view of Dumbarton Bridge, 22x29.5 , folded into self wrapped cover. Map covers central California from San Francisco Peninsula to the Sierras and from Sacramento to Fresno. Shows major cities and connection routes. Includes black and white views of scenic highlights. On versoL \"Rate of tools:, and notes. Date estimated."
-                },
-                {
-                  "label": "State/Province",
-                  "value": "California"
-                },
-                {
-                  "label": "Region",
-                  "value": "San Francisco Bay Area (Calif.)"
-                },
-                {
-                  "label": "Full Title",
-                  "value": "No traffic delays via Dumbarton Bridge ... Quickest route between Palo alto, Stockton and Sacramneto ... NAHL Studios. (Cover title) Dumbarton Bridge : the quickest way between San Francisco - The San Joaquin Valley and the South - Eliminate traffic delays. Approved by Good Roads ... Dambarton Bridge Company, 505 Crocker Building, San Francisco, California."
-                },
-                {
-                  "label": "List No",
-                  "value": "8394.002"
-                },
-                {
-                  "label": "Series No",
-                  "value": "2"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "Nahl Studios"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "Dambarton Bridge Company"
-                },
-                {
-                  "label": "Pub Date",
-                  "value": "1930"
-                },
-                {
-                  "label": "Pub Title",
-                  "value": "No traffic delays via Dumbarton Bridge ... Quickest route between Palo alto, Stockton and Sacramneto ... NAHL Studios. (Cover title) Dumbarton Bridge : the quickest way between San Francisco - The San Joaquin Valley and the South - Eliminate traffic delays. Approved by Good Roads ... Dambarton Bridge Company, 505 Crocker Building, San Francisco, California."
-                },
-                {
-                  "label": "Pub Note",
-                  "value": "See note field above."
-                },
-                {
-                  "label": "Pub List No",
-                  "value": "8394.000"
-                },
-                {
-                  "label": "Pub Type",
-                  "value": "Pocket Map"
-                },
-                {
-                  "label": "Pub Height cm",
-                  "value": "24"
-                },
-                {
-                  "label": "Pub Width cm",
-                  "value": "11"
-                },
-                {
-                  "label": "Image No",
-                  "value": "8394002.jp2"
-                },
-                {
-                  "label": "Download 1",
-                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/168/8394002.jp2 target=_blank>Full Image Download in JP2 Format</a>"
-                },
-                {
-                  "label": "Download 2",
-                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
-                },
-                {
-                  "label": "Authors",
-                  "value": "Nahl Studios; Dambarton Bridge Company"
-                }
-              ],
-              "thumbnail": {
-                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056/full/!96,96/0/default.jpg",
-                "format": "image/jpeg"
-              },
-              "images": [
-                {
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "resource": {
-                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056/full/!1024,1024/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056",
-                      "profile": "http://iiif.io/api/image/2/level1.json",
-                      "protocol": "http://iiif.io/api/image"
-                    },
-                    "format": "image/jpeg",
-                    "width": 6204,
-                    "height": 4806
-                  },
-                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/canvas/c1"
-                }
-              ],
-              "otherContent": [
-                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/list/luna"
-              ],
-              "width": 6204,
-              "height": 4806
-            }
-          ]
-        }
-      ],
-      "logo": {
-        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
-        "format": "image/png"
-      },
-      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290451~90062056"
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260379~5522958/manifest",
       "label": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites.",
       "attribution": "David Rumsey Historical Map Collection",
@@ -2323,6 +2822,368 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~260379~5522958"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/manifest",
+      "label": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites.",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~260375~5522955/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites.",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Lites, Arthur"
+                },
+                {
+                  "label": "Author",
+                  "value": "(Palo Alto) Chamber of Commerce"
+                },
+                {
+                  "label": "Date",
+                  "value": "1960"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites."
+                },
+                {
+                  "label": "Publisher",
+                  "value": "City of Palo Alto"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "Palo Alto"
+                },
+                {
+                  "label": "Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "44"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "57"
+                },
+                {
+                  "label": "Note",
+                  "value": "Date estimated. A birdseye view map bordered by vignette illustrations including \"A Recreational Center on the Bay Front Under Construction\" \"Community Theatre\", Stanford University buildings, California Redwood Park etc., with an historical figure in each corner. Map shows the buildings of Palo Alto and Stanford University."
+                },
+                {
+                  "label": "City",
+                  "value": "Palo Alto (Calif.)"
+                },
+                {
+                  "label": "Region",
+                  "value": "San Francisco Bay Area"
+                },
+                {
+                  "label": "Subject",
+                  "value": "Pictorial map"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites."
+                },
+                {
+                  "label": "List No",
+                  "value": "6791.003"
+                },
+                {
+                  "label": "Series No",
+                  "value": "3"
+                },
+                {
+                  "label": "Page No",
+                  "value": "map side"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Lites, Arthur"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "(Palo Alto) Chamber of Commerce"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1960"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "Palo Alto, California. Palo Alto, A Pictorial Map Drawn from the View Point (Birdseye) of One Aboard a Coastwise Air Liner."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "Double sided folding brochure. Date estimated based on house architecture. Elegant script on the verso promotes the area, with its perfect climate. Several versions of this pamphlet were issued over a period of years from the 1920s through the 1950s, and possibly later. This edition has an image of the Stanford Memorial Church at upper right of the map."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "6791.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Separate Map"
+                },
+                {
+                  "label": "Pub Maps",
+                  "value": "1"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "11"
+                },
+                {
+                  "label": "Image No",
+                  "value": "6791003"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/D5005/6791003.sid target=_blank>Full Image Download in MrSID Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Lites, Arthur; (Palo Alto) Chamber of Commerce"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 9596,
+                    "height": 7512
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/list/luna"
+              ],
+              "width": 9596,
+              "height": 7512
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~260375~5522955"
+    },
+    {
+      "@context": "http://iiif.io/api/presentation/2/context.json",
+      "@type": "sc:Manifest",
+      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/manifest",
+      "label": "Dumbarton Bridge",
+      "attribution": "David Rumsey Historical Map Collection",
+      "service": {
+        "@context": "http://iiif.io/api/search/1/context.json",
+        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~290451~90062056/search",
+        "profile": "http://iiif.io/api/search/1/search"
+      },
+      "sequences": [
+        {
+          "@type": "sc:Sequence",
+          "canvases": [
+            {
+              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/canvas/c1",
+              "@type": "sc:Canvas",
+              "label": "Dumbarton Bridge",
+              "description": "",
+              "metadata": [
+                {
+                  "label": "Author",
+                  "value": "Nahl Studios"
+                },
+                {
+                  "label": "Author",
+                  "value": "Dambarton Bridge Company"
+                },
+                {
+                  "label": "Date",
+                  "value": "1930"
+                },
+                {
+                  "label": "Short Title",
+                  "value": "Dumbarton Bridge"
+                },
+                {
+                  "label": "Publisher",
+                  "value": "Nahl Studios"
+                },
+                {
+                  "label": "Publisher Location",
+                  "value": "San Francisco, Calif."
+                },
+                {
+                  "label": "Type",
+                  "value": "Pocket Map"
+                },
+                {
+                  "label": "Obj Height cm",
+                  "value": "22"
+                },
+                {
+                  "label": "Obj Width cm",
+                  "value": "30"
+                },
+                {
+                  "label": "Scale 1",
+                  "value": "None shown"
+                },
+                {
+                  "label": "Note",
+                  "value": "Birds-eye-view of Dumbarton Bridge, 22x29.5 , folded into self wrapped cover. Map covers central California from San Francisco Peninsula to the Sierras and from Sacramento to Fresno. Shows major cities and connection routes. Includes black and white views of scenic highlights. On versoL \"Rate of tools:, and notes. Date estimated."
+                },
+                {
+                  "label": "State/Province",
+                  "value": "California"
+                },
+                {
+                  "label": "Region",
+                  "value": "San Francisco Bay Area (Calif.)"
+                },
+                {
+                  "label": "Full Title",
+                  "value": "No traffic delays via Dumbarton Bridge ... Quickest route between Palo alto, Stockton and Sacramneto ... NAHL Studios. (Cover title) Dumbarton Bridge : the quickest way between San Francisco - The San Joaquin Valley and the South - Eliminate traffic delays. Approved by Good Roads ... Dambarton Bridge Company, 505 Crocker Building, San Francisco, California."
+                },
+                {
+                  "label": "List No",
+                  "value": "8394.002"
+                },
+                {
+                  "label": "Series No",
+                  "value": "2"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Nahl Studios"
+                },
+                {
+                  "label": "Publication Author",
+                  "value": "Dambarton Bridge Company"
+                },
+                {
+                  "label": "Pub Date",
+                  "value": "1930"
+                },
+                {
+                  "label": "Pub Title",
+                  "value": "No traffic delays via Dumbarton Bridge ... Quickest route between Palo alto, Stockton and Sacramneto ... NAHL Studios. (Cover title) Dumbarton Bridge : the quickest way between San Francisco - The San Joaquin Valley and the South - Eliminate traffic delays. Approved by Good Roads ... Dambarton Bridge Company, 505 Crocker Building, San Francisco, California."
+                },
+                {
+                  "label": "Pub Note",
+                  "value": "See note field above."
+                },
+                {
+                  "label": "Pub List No",
+                  "value": "8394.000"
+                },
+                {
+                  "label": "Pub Type",
+                  "value": "Pocket Map"
+                },
+                {
+                  "label": "Pub Height cm",
+                  "value": "24"
+                },
+                {
+                  "label": "Pub Width cm",
+                  "value": "11"
+                },
+                {
+                  "label": "Image No",
+                  "value": "8394002.jp2"
+                },
+                {
+                  "label": "Download 1",
+                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/168/8394002.jp2 target=_blank>Full Image Download in JP2 Format</a>"
+                },
+                {
+                  "label": "Download 2",
+                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
+                },
+                {
+                  "label": "Authors",
+                  "value": "Nahl Studios; Dambarton Bridge Company"
+                }
+              ],
+              "thumbnail": {
+                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056/full/!96,96/0/default.jpg",
+                "format": "image/jpeg"
+              },
+              "images": [
+                {
+                  "@type": "oa:Annotation",
+                  "motivation": "sc:painting",
+                  "resource": {
+                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056/full/!1024,1024/0/default.jpg",
+                    "@type": "dctypes:Image",
+                    "service": {
+                      "@context": "http://iiif.io/api/image/2/context.json",
+                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~290451~90062056",
+                      "profile": "http://iiif.io/api/image/2/level1.json",
+                      "protocol": "http://iiif.io/api/image"
+                    },
+                    "format": "image/jpeg",
+                    "width": 6204,
+                    "height": 4806
+                  },
+                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/canvas/c1"
+                }
+              ],
+              "otherContent": [
+                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~290451~90062056/list/luna"
+              ],
+              "width": 6204,
+              "height": 4806
+            }
+          ]
+        }
+      ],
+      "logo": {
+        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
+        "format": "image/png"
+      },
+      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~290451~90062056"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
@@ -2846,179 +3707,6 @@
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
       "@type": "sc:Manifest",
-      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~272051~90045750/manifest",
-      "label": "Pictorial map of Palo Alto and the San Francisco Penninsula",
-      "attribution": "David Rumsey Historical Map Collection",
-      "service": {
-        "@context": "http://iiif.io/api/search/1/context.json",
-        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~272051~90045750/search",
-        "profile": "http://iiif.io/api/search/1/search"
-      },
-      "sequences": [
-        {
-          "@type": "sc:Sequence",
-          "canvases": [
-            {
-              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~272051~90045750/canvas/c1",
-              "@type": "sc:Canvas",
-              "label": "Pictorial map of Palo Alto and the San Francisco Penninsula",
-              "description": "",
-              "metadata": [
-                {
-                  "label": "Author",
-                  "value": "Lites, Arthur"
-                },
-                {
-                  "label": "Date",
-                  "value": "1945"
-                },
-                {
-                  "label": "Short Title",
-                  "value": "Pictorial map of Palo Alto and the San Francisco Penninsula"
-                },
-                {
-                  "label": "Publisher",
-                  "value": "No Publisher"
-                },
-                {
-                  "label": "Publisher Location",
-                  "value": "Palo Alto, Calif."
-                },
-                {
-                  "label": "Type",
-                  "value": "Separate Map"
-                },
-                {
-                  "label": "Obj Height cm",
-                  "value": "16"
-                },
-                {
-                  "label": "Obj Width cm",
-                  "value": "28"
-                },
-                {
-                  "label": "Scale 1",
-                  "value": "None shown"
-                },
-                {
-                  "label": "Note",
-                  "value": "Uncolored pictorial map, 16x27.5, printed on verso of fold-out Club Breakfast menu for the President Hotel, Palo alto California. printed on light tan textured paper. Map showing cities, roads, railroads, major buildings, etc., Relief shown pictorially and by hachures. Includes compass rose oriented with the north to the upper center. The hotel menu includes list of Club breakfasts and price range. The cover of the menu includes a small image of the hotel, with title\" Hotel President Palo Alto California ...\". Date estimated."
-                },
-                {
-                  "label": "City",
-                  "value": "Palo Alto (Calif.)"
-                },
-                {
-                  "label": "Region",
-                  "value": "San Francisco Bay Region"
-                },
-                {
-                  "label": "Subject",
-                  "value": "Pictorial map"
-                },
-                {
-                  "label": "Full Title",
-                  "value": "Pictorial map of Palo Alto and the San Francisco Penninsula. Arthur Lites. (Cover title) Hotel President : Palo Alto California, Coffee Shop and Dining Room."
-                },
-                {
-                  "label": "List No",
-                  "value": "8315.003"
-                },
-                {
-                  "label": "Series No",
-                  "value": "3"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "Lites, Arthur"
-                },
-                {
-                  "label": "Pub Date",
-                  "value": "1945"
-                },
-                {
-                  "label": "Pub Title",
-                  "value": "Pictorial map of Palo Alto and the San Francisco Penninsula. Arthur Lites. (Cover title) Hotel President : Palo Alto California, Coffee Shop and Dining Room."
-                },
-                {
-                  "label": "Pub Note",
-                  "value": "See note field above."
-                },
-                {
-                  "label": "Pub List No",
-                  "value": "8315.000"
-                },
-                {
-                  "label": "Pub Type",
-                  "value": "Ephemera"
-                },
-                {
-                  "label": "Pub Height cm",
-                  "value": "29"
-                },
-                {
-                  "label": "Pub Width cm",
-                  "value": "18"
-                },
-                {
-                  "label": "Image No",
-                  "value": "8315003.jp2"
-                },
-                {
-                  "label": "Download 1",
-                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/153/8315003.jp2 target=_blank>Full Image Download in JP2 Format</a>"
-                },
-                {
-                  "label": "Download 2",
-                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
-                },
-                {
-                  "label": "Authors",
-                  "value": "Lites, Arthur"
-                }
-              ],
-              "thumbnail": {
-                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~272051~90045750/full/!96,96/0/default.jpg",
-                "format": "image/jpeg"
-              },
-              "images": [
-                {
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "resource": {
-                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~272051~90045750/full/!1024,1024/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~272051~90045750",
-                      "profile": "http://iiif.io/api/image/2/level1.json",
-                      "protocol": "http://iiif.io/api/image"
-                    },
-                    "format": "image/jpeg",
-                    "width": 5884,
-                    "height": 3784
-                  },
-                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~272051~90045750/canvas/c1"
-                }
-              ],
-              "otherContent": [
-                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~272051~90045750/list/luna"
-              ],
-              "width": 5884,
-              "height": 3784
-            }
-          ]
-        }
-      ],
-      "logo": {
-        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
-        "format": "image/png"
-      },
-      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~272051~90045750"
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@type": "sc:Manifest",
       "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~350028~90117419/manifest",
       "label": "San Mateo",
       "attribution": "David Rumsey Historical Map Collection",
@@ -3329,191 +4017,6 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~354671~90121625"
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@type": "sc:Manifest",
-      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/manifest",
-      "label": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites.",
-      "attribution": "David Rumsey Historical Map Collection",
-      "service": {
-        "@context": "http://iiif.io/api/search/1/context.json",
-        "@id": "https://www.davidrumsey.com/luna/servlet/iiif/services/RUMSEY~8~1~260375~5522955/search",
-        "profile": "http://iiif.io/api/search/1/search"
-      },
-      "sequences": [
-        {
-          "@type": "sc:Sequence",
-          "canvases": [
-            {
-              "@id": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/canvas/c1",
-              "@type": "sc:Canvas",
-              "label": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites.",
-              "description": "",
-              "metadata": [
-                {
-                  "label": "Author",
-                  "value": "Lites, Arthur"
-                },
-                {
-                  "label": "Author",
-                  "value": "(Palo Alto) Chamber of Commerce"
-                },
-                {
-                  "label": "Date",
-                  "value": "1960"
-                },
-                {
-                  "label": "Short Title",
-                  "value": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites."
-                },
-                {
-                  "label": "Publisher",
-                  "value": "City of Palo Alto"
-                },
-                {
-                  "label": "Publisher Location",
-                  "value": "Palo Alto"
-                },
-                {
-                  "label": "Type",
-                  "value": "Separate Map"
-                },
-                {
-                  "label": "Obj Height cm",
-                  "value": "44"
-                },
-                {
-                  "label": "Obj Width cm",
-                  "value": "57"
-                },
-                {
-                  "label": "Note",
-                  "value": "Date estimated. A birdseye view map bordered by vignette illustrations including \"A Recreational Center on the Bay Front Under Construction\" \"Community Theatre\", Stanford University buildings, California Redwood Park etc., with an historical figure in each corner. Map shows the buildings of Palo Alto and Stanford University."
-                },
-                {
-                  "label": "City",
-                  "value": "Palo Alto (Calif.)"
-                },
-                {
-                  "label": "Region",
-                  "value": "San Francisco Bay Area"
-                },
-                {
-                  "label": "Subject",
-                  "value": "Pictorial map"
-                },
-                {
-                  "label": "Full Title",
-                  "value": "A Pictorial Map of Palo Alto and San Francisco Peninsula by Arthur Lites."
-                },
-                {
-                  "label": "List No",
-                  "value": "6791.003"
-                },
-                {
-                  "label": "Series No",
-                  "value": "3"
-                },
-                {
-                  "label": "Page No",
-                  "value": "map side"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "Lites, Arthur"
-                },
-                {
-                  "label": "Publication Author",
-                  "value": "(Palo Alto) Chamber of Commerce"
-                },
-                {
-                  "label": "Pub Date",
-                  "value": "1960"
-                },
-                {
-                  "label": "Pub Title",
-                  "value": "Palo Alto, California. Palo Alto, A Pictorial Map Drawn from the View Point (Birdseye) of One Aboard a Coastwise Air Liner."
-                },
-                {
-                  "label": "Pub Note",
-                  "value": "Double sided folding brochure. Date estimated based on house architecture. Elegant script on the verso promotes the area, with its perfect climate. Several versions of this pamphlet were issued over a period of years from the 1920s through the 1950s, and possibly later. This edition has an image of the Stanford Memorial Church at upper right of the map."
-                },
-                {
-                  "label": "Pub List No",
-                  "value": "6791.000"
-                },
-                {
-                  "label": "Pub Type",
-                  "value": "Separate Map"
-                },
-                {
-                  "label": "Pub Maps",
-                  "value": "1"
-                },
-                {
-                  "label": "Pub Height cm",
-                  "value": "24"
-                },
-                {
-                  "label": "Pub Width cm",
-                  "value": "11"
-                },
-                {
-                  "label": "Image No",
-                  "value": "6791003"
-                },
-                {
-                  "label": "Download 1",
-                  "value": "<a href=https://www.davidrumsey.com/rumsey/download.pl?image=/D5005/6791003.sid target=_blank>Full Image Download in MrSID Format</a>"
-                },
-                {
-                  "label": "Download 2",
-                  "value": "<a href=\"https://www.extensis.com/support/geoviewer-9\" target=\"_blank\">GeoViewer for JP2 and SID files</a>"
-                },
-                {
-                  "label": "Authors",
-                  "value": "Lites, Arthur; (Palo Alto) Chamber of Commerce"
-                }
-              ],
-              "thumbnail": {
-                "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955/full/!96,96/0/default.jpg",
-                "format": "image/jpeg"
-              },
-              "images": [
-                {
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "resource": {
-                    "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955/full/!1024,1024/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://www.davidrumsey.com/luna/servlet/iiif/RUMSEY~8~1~260375~5522955",
-                      "profile": "http://iiif.io/api/image/2/level1.json",
-                      "protocol": "http://iiif.io/api/image"
-                    },
-                    "format": "image/jpeg",
-                    "width": 9596,
-                    "height": 7512
-                  },
-                  "on": "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/canvas/c1"
-                }
-              ],
-              "otherContent": [
-                "https://www.davidrumsey.com/luna/servlet/iiif/m/RUMSEY~8~1~260375~5522955/list/luna"
-              ],
-              "width": 9596,
-              "height": 7512
-            }
-          ]
-        }
-      ],
-      "logo": {
-        "@id": "https://www.davidrumsey.com/luna/images/LUNAIIIF80.png",
-        "format": "image/png"
-      },
-      "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~260375~5522955"
     },
     {
       "@context": "http://iiif.io/api/presentation/2/context.json",
@@ -5225,682 +5728,6 @@
         "format": "image/png"
       },
       "related": "https://www.davidrumsey.com/luna/servlet/detail/RUMSEY~8~1~329866~90098310"
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78562/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "Cañada del Corte de Madera : [San Mateo Co., Calif.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 36"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 1119,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78562/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 1119,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 1119,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78562-cubanc00001025_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78581/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "[Diseño del Rancho Cañada del Corte de Madera : Calif.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 960,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78581/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 960,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 960,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78581-cubanc00000713_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/78582/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "San emidio en la Cañada del Corte de Madera : [Calif. / José Domingo Peralta, maker.]"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              null
-            ]
-          },
-          "height": 777,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/78582/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 777,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 777,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [
-            {
-              "label": "local_note",
-              "value": "[2026-11-26]: \"This map from 1862 shows Rancho Rincon de San Francisquito, and includes an aguajito, which is a small watering hole, and a house labeled as Peña’s. According to archeological evidence, the aguajito is likely the water body that became Lagunita.\n\nSurrounding the aguajito are many trails that cattle used to travel downward to drink water at the Eye of the Horse. The Eye of the Horse is likely a dark colored body of water, which could be the name of the aguajito, or it could be another place where the cattle were watered.\n\nNear the top of the map, above the aguajito, is the Arrastradero Road of the Mission of Santa Clara (not the same as today’s Arastradero Road). Just above Arrastradero Road is San Francisquito Creek, which runs in a similar location today.\n\nThe borders of Rancho Rincon de San Francisquito are defined by the other nearby landholdings. At the top is the house of Antonio Buelna of Rancho San Francisquito. To the right is the house of Mariano Castro, which would be near Mountain View today. Below that is the house of Secondino Robles, which would be near Alma and Ferne today. At the bottom of the map is the House of Gorgonio of Rancho de la Purísima Concepción. Gorgonio was a Native American person who was baptized into the mission and was the original grantee of Rancho de la Purísima Concepción. By the late 1800s, this land holding belonged to Juana Briones. On the left side of the map is Rancho San Emidio in the Cañada del Corte de Madera, which was granted to Máximo Martínez.\""
-            }
-          ],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:78582-cubanc00000715_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/3/context.json",
-      "id": "https://digicoll.lib.berkeley.edu/record/79436/export/iiif_manifest",
-      "type": "Manifest",
-      "label": {
-        "none": [
-          "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-        ]
-      },
-      "metadata": [
-        {
-          "label": {
-            "none": [
-              "Title"
-            ]
-          },
-          "value": {
-            "none": [
-              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Creator"
-            ]
-          },
-          "value": {
-            "none": [
-              "United States. District Court (California : Northern District). Land case. 81"
-            ]
-          }
-        },
-        {
-          "label": {
-            "none": [
-              "Collections"
-            ]
-          },
-          "value": {
-            "none": [
-              "Bancroft Library, Digital Collections, Maps of Private Land Grant Cases of California, [ca. 1840-ca. 1892]"
-            ]
-          }
-        }
-      ],
-      "viewingDirection": "left-to-right",
-      "behavior": [
-        "paged"
-      ],
-      "items": [
-        {
-          "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
-          "type": "Canvas",
-          "label": {
-            "none": [
-              "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-            ]
-          },
-          "height": 1192,
-          "width": 1500,
-          "items": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/page/0",
-              "type": "AnnotationPage",
-              "items": [
-                {
-                  "id": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/image/0",
-                  "target": "https://digicoll.lib.berkeley.edu/nanna/iiif/79436/canvas/0",
-                  "type": "Annotation",
-                  "motivation": "painting",
-                  "body": {
-                    "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                    "type": "Image",
-                    "format": "image/jpeg",
-                    "height": 1192,
-                    "width": 1500,
-                    "service": [
-                      {
-                        "@context": "http://iiif.io/api/image/2/context.json",
-                        "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                        "@type": "ImageService2",
-                        "height": 1192,
-                        "width": 1500,
-                        "profile": "http://iiif.io/api/image/2/level2.json",
-                        "protocol": "http://iiif.io/api/image",
-                        "tiles": [
-                          {
-                            "scaleFactors": [
-                              1,
-                              2,
-                              4,
-                              8,
-                              16,
-                              32
-                            ],
-                            "width": 1024
-                          }
-                        ]
-                      }
-                    ]
-                  }
-                }
-              ]
-            }
-          ],
-          "annotations": [],
-          "metadata": [
-            {
-              "label": {
-                "none": [
-                  "Description"
-                ]
-              },
-              "value": {
-                "none": [
-                  "Plat of the Rancho Rincon de San Francisquito, finally confirmed to Teodoro and Secundino Robles : [Santa Clara Co., Calif.] / as located by the U.S. Surveyor General"
-                ]
-              }
-            },
-            {
-              "label": "local_note",
-              "value": "[2026-11-26]: Source link is not working, use: https://digicoll.lib.berkeley.edu/record/79436?v=uv#?xywh=-366%2C-38%2C2230%2C1266"
-            }
-          ],
-          "thumbnail": [
-            {
-              "id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg/full/90,/0/default.jpg",
-              "type": "Image",
-              "service": [
-                {
-                  "@context": "http://iiif.io/api/image/2/context.json",
-                  "@id": "https://digicoll.lib.berkeley.edu/nanna/api/multimedia/image/v2/recid:79436-cubanc00002215_46a_k.jpg",
-                  "@type": "ImageService2",
-                  "profile": "http://iiif.io/api/image/2/level2.json"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "rendering": [],
-      "service": []
-    },
-    {
-      "@context": "http://iiif.io/api/presentation/2/context.json",
-      "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest",
-      "@type": "sc:Manifest",
-      "label": "Palo Alto Stock Farm, established 1876, discontinued, 1903",
-      "attribution": "Provided by the Stanford University Libraries",
-      "logo": {
-        "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette/full/400,/0/default.jpg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/wy534zh7137/SULAIR_rosette",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        }
-      },
-      "seeAlso": {
-        "@id": "https://purl.stanford.edu/qq519rc8294.mods",
-        "format": "application/mods+xml"
-      },
-      "metadata": [
-        {
-          "label": "Available Online",
-          "value": "<a href='https://purl.stanford.edu/qq519rc8294'>https://purl.stanford.edu/qq519rc8294</a>"
-        },
-        {
-          "label": "Title",
-          "value": "Palo Alto Stock Farm, established 1876, discontinued, 1903"
-        },
-        {
-          "label": "Type",
-          "value": "Maps"
-        },
-        {
-          "label": "Format",
-          "value": "13 x 16 in."
-        },
-        {
-          "label": "Language",
-          "value": "English"
-        },
-        {
-          "label": "Abstract",
-          "value": "Contains ledger indentifying stalls, buildings and places of interest by number"
-        },
-        {
-          "label": "Description",
-          "value": "Digitized by Stanford University Libraries."
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford, Leland, 1824-1893"
-        },
-        {
-          "label": "Subject",
-          "value": "Palo Alto Stock Farm (Calif.)"
-        },
-        {
-          "label": "Subject",
-          "value": "Stanford (Calif.)"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°12′13″W -- 122°09′00″W / 37°29′13″N -- 37°24′54″N"
-        },
-        {
-          "label": "Coverage",
-          "value": "122°12′14″W -- 122°09′01″W / 37°29′13″N -- 37°24′54″N"
-        },
-        {
-          "label": "Identifier",
-          "value": "Source ID: sc1049_m151"
-        },
-        {
-          "label": "Identifier",
-          "value": "https://purl.stanford.edu/qq519rc8294"
-        },
-        {
-          "label": "Relation",
-          "value": "Stanford University map collection : 1853-1998"
-        },
-        {
-          "label": "Record published",
-          "value": "2026-08-01"
-        }
-      ],
-      "description": "Digitized by Stanford University Libraries.",
-      "thumbnail": {
-        "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001/full/!400,400/0/default.jpg",
-        "@type": "dctypes:Image",
-        "format": "image/jpeg",
-        "service": {
-          "@context": "http://iiif.io/api/image/2/context.json",
-          "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0001",
-          "profile": "http://iiif.io/api/image/2/level2.json"
-        },
-        "width": 309,
-        "height": 400
-      },
-      "sequences": [
-        {
-          "@id": "https://purl.stanford.edu/qq519rc8294/iiif/manifest#sequence-1",
-          "@type": "sc:Sequence",
-          "label": "Current order",
-          "viewingDirection": "left-to-right",
-          "canvases": [
-            {
-              "@id": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
-              "@type": "sc:Canvas",
-              "label": "Image 2",
-              "height": 10260,
-              "width": 8079,
-              "rendering": [
-                {
-                  "@id": "https://stacks.stanford.edu/file/qq519rc8294/qq519rc8294_00_0002.jp2",
-                  "label": "Original source file (14.9 MB)",
-                  "format": "image/jp2"
-                }
-              ],
-              "images": [
-                {
-                  "@id": "https://purl.stanford.edu/qq519rc8294/iiif/annotation/https:%2F%2Fcocina.sul.stanford.edu%2Ffile%2Fqq519rc8294-qq519rc8294_2%2Fqq519rc8294_00_0002.jp2",
-                  "@type": "oa:Annotation",
-                  "motivation": "sc:painting",
-                  "on": "https://purl.stanford.edu/qq519rc8294/iiif/canvas/cocina-fileSet-qq519rc8294-qq519rc8294_2",
-                  "resource": {
-                    "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002/full/full/0/default.jpg",
-                    "@type": "dctypes:Image",
-                    "format": "image/jpeg",
-                    "height": 10260,
-                    "width": 8079,
-                    "service": {
-                      "@context": "http://iiif.io/api/image/2/context.json",
-                      "@id": "https://stacks.stanford.edu/image/iiif/qq519rc8294%2Fqq519rc8294_00_0002",
-                      "profile": "http://iiif.io/api/image/2/level2.json"
-                    }
-                  }
-                }
-              ]
-            }
-          ]
-        }
-      ]
     }
   ]
 }
